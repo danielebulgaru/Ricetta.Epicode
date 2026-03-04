@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: white;
+  color: black;
+}
+
+.top-header {
+  text-align: center;
+  background-color: white;
+  margin-top: 20px;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: teal;
+}
+
+.logo span {
+  color: gray;
+}
+
+.sub-header {
+  background-color: beige;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-top: 30px;
+}
+
+.description {
+  text-align: center;
+  font-size: 16px;
+  color: gray;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+.image-box {
+  text-align: center;
+}
+
+.image-box img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.image-credit {
+  font-size: 12px;
+  color: gray;
+  margin-top: 5px;
+}
+
+.featured {
+  border-left: 4px solid orange;
+  font-size: 14px;
+  color: black;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.featured strong {
+  color: orangered;
+  font-weight: bold;
+}
+
+.featured a {
+  color: teal;
+  text-decoration: none;
+  display: block;
+  margin-top: 5px;
+}
+
+.ingredients h3,
+.method h3 {
+  font-size: 22px;
+  border-bottom: 1px solid lightgray;
+  margin-top: 30px;
+}
+
+.ingredients h4 {
+  font-size: 18px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+ul {
+  margin-top: 10px;
+  margin-bottom: 15px;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 7px;
+}
+
+.method ol {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.method li {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
